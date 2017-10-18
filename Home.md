@@ -1,6 +1,6 @@
 # TUTORIAL MODELLAZIONE DI UN PORTA SAPONE IN 3DS MAX
 
-##1) Creare tre piani e applicarvi le immagini delle varie viste del proprio oggetto.
+1) Creare tre piani e applicarvi le immagini delle varie viste del proprio oggetto.
 ![1](https://raw.githubusercontent.com/romaniavarone/labmod17_ex1/master/img/tutorial/1.png)
 
 2) Partendo da un ”Box”, creo la base del mio oggetto, allargando la base lungo l’asse X e restringo la faccia superiore proporzionalmente.
